@@ -10,4 +10,4 @@ Layout: https://github.com/qiurenW/ECE411/blob/master/versioncontroll/Layout%20v
 
 Version Control for Schematic & Layout  https://github.com/qiurenW/ECE411/tree/master/versioncontroll
 
-Bill:
+Bill of Materials:
