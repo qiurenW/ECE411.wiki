@@ -8,6 +8,6 @@ Schematic:
 
 Layout:
 
-Version Control is in the code part. 
+Version Control for Schematic & Layout  https://github.com/qiurenW/ECE411/tree/master/versioncontroll
 
 Bill:
