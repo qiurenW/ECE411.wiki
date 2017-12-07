@@ -4,7 +4,7 @@ Project Requirement https://github.com/qiurenW/ECE411/blob/master/Project%20Requ
 
 Code:https://github.com/qiurenW/ECE411/blob/master/Code%20Version%20Control/code%20v1.3
 
-Schematic:
+Schematic: https://github.com/qiurenW/ECE411/tree/master/versioncontroll/Schematic%20V2.1
 
 Layout:
 
