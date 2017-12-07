@@ -1,0 +1,1 @@
+https://github.com/qiurenW/ECE411/tree/master/Eagle%20CAD%20Library%20Resource
